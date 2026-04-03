@@ -31,6 +31,7 @@ struct UserProfileView: View {
     }
     
     var body: some View {
+      
         Form{
             Section(header: Text("Basic Details")) {
                 TextField("Name", text: $name)

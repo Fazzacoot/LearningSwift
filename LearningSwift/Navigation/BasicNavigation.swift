@@ -9,7 +9,25 @@ import SwiftUI
 
 struct BasicNavigation: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        NavigationStack {
+            VStack {
+                NavigationLink("Go to Detail", value: "detail")
+            }
+            .navigationDestination(for: String.self) { value in
+                switch value {
+                case "detail":
+                    DetailView()
+                default:
+                    Text("Unknown")
+                }
+            }
+        }
+    }
+}
+
+struct DetailView: View {
+    var body: some View {
+        Text("Detail Screen")
     }
 }
 

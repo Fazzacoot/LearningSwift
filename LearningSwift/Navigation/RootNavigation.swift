@@ -1,38 +1,36 @@
 import SwiftUI
 
-
-
 struct RootView: View {
     var body: some View {
         NavigationStack {
             List {
-                NavigationLink("Open Details", value: Route.details(id: 42))
-                NavigationLink("Open Settings", value: Route.settings)
+                NavigationLink("Open Details", value: RouteNavigation.details(id: 42))
+                NavigationLink("Open Settings", value: RouteNavigation.settings)
             }
             .navigationTitle("Home")
-            .navigationDestination(for: Route.self) { route in
+            .navigationDestination(for: RouteNavigation.self) { route in
                 switch route {
                 case .details(let id):
-                    DetailsView(id: id)
+                    DetailsViewRoot(id: id)
                 case .settings:
-                    SettingsView()
+                    SettingsViewRoot()
                 }
             }
         }
     }
 }
-enum Route: Hashable {
+enum RouteNavigation: Hashable {
     case details(id: Int)
     case settings
 }
-struct DetailsView: View {
+struct DetailsViewRoot: View {
     let id: Int
     var body: some View {
         Text("Details: \(id)")
             .navigationTitle("Details")
     }
 }
-struct SettingsView: View {
+struct SettingsViewRoot: View {
     var body: some View {
         Text("Settings")
             .navigationTitle("Settings")
