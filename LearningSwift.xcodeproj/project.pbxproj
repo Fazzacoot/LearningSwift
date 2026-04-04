@@ -11,11 +11,6 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		961721A72F7EAA6A007F7E87 /* Navigation Template */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Navigation Template";
-			sourceTree = "<group>";
-		};
 		967E04202F7ADC1700E43D60 /* LearningSwift */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = LearningSwift;
@@ -39,7 +34,6 @@
 			children = (
 				967E04202F7ADC1700E43D60 /* LearningSwift */,
 				967E041F2F7ADC1700E43D60 /* Products */,
-				961721A72F7EAA6A007F7E87 /* Navigation Template */,
 			);
 			sourceTree = "<group>";
 		};
@@ -67,7 +61,6 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				961721A72F7EAA6A007F7E87 /* Navigation Template */,
 				967E04202F7ADC1700E43D60 /* LearningSwift */,
 			);
 			name = LearningSwift;
